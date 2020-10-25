@@ -27,29 +27,86 @@
 
 .Table keyboard 键盘
 |===
-| 英语|汉子| 拼音
+| 英语|汉子| 拼音 | 
 
 | 《space》
 | 空格
 | 12
+| space character
 
-| # hash sign
-| 井号
-| 31
-
-| Esc Escape Character
+| Esc 
 | 退出号
 |
+| Escape character
+
+| F1
+|
+|
+|
+
+| Home
+|
+|
+|
+
+| End
+|
+|
+| 
+
+| Insert
+|
+|
+|
+
+| Delete
+|
+|
+|
+
 
 | ~
+|
+|
+| tilda
+
+| ！
+|
 |
 |
 
 | `
 |
 |
+|
 
 | @
+|
+|
+|
+
+| # 
+| 井号
+| 31
+| hash sign
+
+| $
+| 美元符号
+| 3244
+|
+
+| %
+|
+|
+|
+
+| ^
+|
+|
+|
+
+| &
+|
 |
 |
 
