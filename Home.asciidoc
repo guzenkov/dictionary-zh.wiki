@@ -15,11 +15,17 @@
 | priority
 | 优先级 
 | 112
-| Ansible 设之文件的优先级是：$ANSIBLE_CONFIG -> ./ansible.cfg -> ~/.ansible.cfg ->  /etc/ansible.cfg
+| Ansible 设置文件的优先级是：$ANSIBLE_CONFIG -> ./ansible.cfg -> ~/.ansible.cfg ->  /etc/ansible.cfg
 
 | command line (CLI)
 | 命令行
 |112
+|
+
+| reconnect
+| 重连 
+| 22
+| I need to reconnect， 我想重连
 
 
 
