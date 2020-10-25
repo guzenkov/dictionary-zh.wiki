@@ -12,6 +12,11 @@
 | 2424
 | 清打开你们的实验环境 Please start your lab environment
 
+| a lab
+| 实验室
+| 244
+| 清打开你的实验室页面
+
 | priority
 | 优先级 
 | 112
@@ -26,6 +31,11 @@
 | 重连 
 | 22
 | I need to reconnect， 我想重连
+
+| monitor
+| 显示屏
+| 342
+| The monitor is connected to the system block
 
 
 
