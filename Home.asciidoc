@@ -33,12 +33,12 @@
 | 空格
 | 12
 
-| #
-| 荆浩
+| # hash sign
+| 井号
 | 31
 
-| Esc
-|
+| Esc Escape Character
+| 退出号
 |
 
 | ~
