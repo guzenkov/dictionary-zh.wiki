@@ -155,7 +155,7 @@
 |
 | right curly bracket
 
-| |
+| \|
 |
 |
 | pipeline
