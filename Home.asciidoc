@@ -155,7 +155,7 @@
 |
 | right curly bracket
 
-| \|
+| |
 |
 |
 | pipeline
@@ -165,17 +165,17 @@
 |
 | forward slash
 
-| \\
+| \
 |
 |
 | back slash
 
-| \[
+| [
 |
 |
 | open curly bracket
 
-| \]
+| ]
 |
 |
 | close curly bracket
