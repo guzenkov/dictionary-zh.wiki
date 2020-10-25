@@ -1,3 +1,4 @@
 .Table Chinese-English IT phrases
-| 汉子| 拼音| 英语| 力矩|
+| 汉子| 拼音| 英语| 例句|
+| 实验环境| 2424| lab environment | 清打开你们的实验环境|
 
