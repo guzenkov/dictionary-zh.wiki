@@ -1,0 +1,3 @@
+.Table Chinese-English IT phrases
+| 汉子| 拼音| 英语| 力矩|
+
