@@ -32,7 +32,7 @@
 | 《space》
 | 空格
 | 12
-| space character
+| Space character
 
 | Esc 
 | 退出号
@@ -42,27 +42,27 @@
 | F1
 |
 |
-|
+| F One 
 
 | Home
 |
 |
-|
+| Home button
 
 | End
 |
 |
-| 
+| End button
 
 | Insert
 |
 |
-|
+| Insert button
 
 | Delete
 |
 |
-|
+| Delete button
 
 
 | ~
@@ -73,17 +73,17 @@
 | ！
 |
 |
-|
+| exclamation mark
 
 | `
 |
 |
-|
+| back tick
 
 | @
 |
 |
-|
+| at
 
 | # 
 | 井号
@@ -93,22 +93,93 @@
 | $
 | 美元符号
 | 3244
-|
+| dollar sign
 
 | %
 |
 |
-|
+| percentage mark
 
 | ^
 |
 |
-|
+| circumflex
 
 | &
 |
 |
+| and
+
+| *
 |
+|
+| asterisk
+
+| (
+|
+|
+| open bracket
+
+| )
+|
+|
+| close bracket
+
+| -
+|
+|
+| dash/minus/hyphen
+
+| +
+|
+|
+| plus sign
+
+| = 
+|
+|
+| equal 
+
+| Tab 
+| 
+|
+| Tab (tabulation) character
+
+| {
+|
+|
+| left curly bracket
+
+| }
+|
+|
+| right curly bracket
+
+| \|
+|
+|
+| pipeline
+
+| /
+|
+|
+| forward slash
+
+| \\
+|
+|
+| back slash
+
+| \[
+|
+|
+| open curly bracket
+
+| \]
+|
+|
+| close curly bracket
+
 
 
 |===
